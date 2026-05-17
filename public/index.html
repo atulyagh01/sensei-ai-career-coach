@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sensei - AI Career Coach</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Sensei</p>
+          <h1>AI Career Coach</h1>
+          <p class="lede">
+            Build a sharper resume, practice mock interviews, and get focused career next steps.
+          </p>
+        </div>
+        <div class="status" id="status">Checking server...</div>
+      </section>
+
+      <section class="workspace">
+        <form id="profileForm" class="panel">
+          <h2>Profile</h2>
+          <label>
+            Name
+            <input name="name" placeholder="Aarav Sharma" />
+          </label>
+          <label>
+            Target role
+            <input name="targetRole" placeholder="Full Stack Developer" />
+          </label>
+          <label>
+            Skills
+            <textarea name="skills" placeholder="Node.js, REST APIs, PostgreSQL, React, GitHub"></textarea>
+          </label>
+          <label>
+            Projects
+            <textarea name="projects" placeholder="Finance tracker app, portfolio website"></textarea>
+          </label>
+          <label>
+            Experience or achievements
+            <textarea name="experience" placeholder="Created dashboards, automated reports"></textarea>
+          </label>
+          <button type="submit">Generate Career Kit</button>
+        </form>
+
+        <section class="results">
+          <article class="panel output">
+            <h2>Resume Builder</h2>
+            <div id="resumeOutput" class="empty">Your resume bullets will appear here.</div>
+          </article>
+
+          <article class="panel output">
+            <h2>Mock Interview</h2>
+            <div id="interviewOutput" class="empty">Interview questions will appear here.</div>
+          </article>
+
+          <article class="panel output">
+            <h2>Career Insights</h2>
+            <div id="insightsOutput" class="empty">Personalized next steps will appear here.</div>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
